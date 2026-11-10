@@ -1,0 +1,16 @@
+body {
+    margin: 0px;
+    padding: 0px;
+}
+header {
+    background-color: #80796c;
+    height: 100px;
+}
+main {
+    background-color: #afa07f;
+    height: 100vh;
+}
+footer {
+    background-color: #d7cebb;
+    height: 50px;
+}
