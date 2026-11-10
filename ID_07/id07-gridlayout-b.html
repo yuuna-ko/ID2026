@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>CSS Grid Layout</title>
+        <style>
+            .container {
+                display: grid;
+                grid-template-rows: 100px 100px 150px 100px;
+                grid-template-columns: 100px 300px 100px;
+                grid-template-areas:
+                    "areaA areaA areaA"
+                    "areaB areaC areaD"
+                    "areaB areaC areaE"
+                    "areaF areaF areaF";
+            }
+            .item1{
+                grid-area: areaA;
+                background-color: rgb(255, 129, 129);
+                margin: 3px;
+                font-size: 30px;
+                font-weight: bold;
+            }
+            .item2{
+                grid-area: areaB;
+                background-color: rgb(108, 108, 247);
+                margin: 3px;
+            }
+            .item3{
+                grid-area: areaC;
+                background-color: rgb(152, 240, 152);
+                margin: 3px;
+            }
+            .item4{
+                grid-area: areaD;
+                background-color: rgb(72, 72, 72);
+                margin: 3px;
+            }
+            .item5{
+                grid-area: areaE;
+                background-color: rgb(249, 147, 221);
+                margin: 3px;
+            }
+            .item6{
+                grid-area: areaF;
+                background-color: rgb(188, 188, 188) ;
+                margin: 3px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <div class="item1">タイトル</div>
+            <div class="item2">ナビ</div>
+            <div class="item3">メイン</div>
+            <div class="item4">広告</div>
+            <div class="item5">サイド</div>
+            <div class="item6">フッター</div>
+        </div>
+    </body>
+</html>
