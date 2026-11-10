@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>フォームのサンプル</title>
+    </head>
+    <body>
+        <form action="example.php" method="post">
+            ここにフォームの部品が入ります
+        </form>
+        <br>
+        <input type="text">
+        <br>
+        <input type="text" placeholder="名字 名前">
+        <br>
+        性別：
+        <input type="radio" name="gender" value="男">男
+        <input type="radio" name="gender" value="女" checked>女
+        <input type="radio" name="gender" value="その他">その他
+        <br>
+        好きな色：
+        <input type="checkbox" name="color" value="赤" checked>赤
+        <input type="checkbox" name="color" value="青">青
+        <input type="checkbox" name="color" value="黄">黄
+        <input type="checkbox" name="color" value="緑">緑
+        <br>
+        <input type="submit" value="送信する">
+        <br>
+        <input type="image" src="images/button.png" alt="送信する">
+        <br>
+        血液型
+        <select name="bloodtype">
+            <option value="A">A</option>
+            <option value="B">B</option>
+            <option value="O">O</option>
+            <option value="AB">AB</option>
+        </select>
+        <br>
+        <textarea name="message" placeholder="メッセージを入力"></textarea>
+        <br>
+        <input type="checkbox" name="travel" value="日本国内" id="japan">
+        <label for="japan">日本国内</label>
+
+        <input type="checkbox" name="travel" value="ヨーロッパ" id="europe">
+        <label for="europe">ヨーロッパ</label>
+
+        <input type="checkbox" name="travel" value="東南アジア" id="asia">
+        <label for="asia">東南アジア</label>
+        
+    </body>
+</html>
