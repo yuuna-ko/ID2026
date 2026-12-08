@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>WORLD NEWS</title>
+        <meta name="description" content="最新の世界ニュースを届けるサイト">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            .container {
+                display: grid;
+                grid-template-rows: 50px 600px 1550px 200px;
+                grid-template-areas:
+                    "header"
+                    "main"
+                    "content"
+                    "footer";
+            }
+            .header {
+                grid-area: header;
+                background-color: #F6F8F9;
+            }
+            .main {
+                grid-area: main;
+                background-color: #FFFFFF;
+            }
+            .content {
+                grid-area: content;
+                background-color: #F6F8F9;
+            }
+            .footer {
+                grid-area: footer;
+                background-color: #A6ADB4;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <header class="page-header wrapper">
+                <h3>LOGO</h3>
+                    <nav>
+                        <ul class="main-nav font-english">
+                            <li><a href="#">HOME</a></li>
+                            <li><a href="#">DISCOVERY</a></li>
+                            <li><a href="#">PHOTOS</a></li>
+                            <li><a href="#">CONTACT</a></li>
+                        </ul>
+                    </nav>
+            </header>
+            <div class="main">メイン</div>
+            <div class="content">コンテンツ</div>
+            <div class="footer">フッター</div>
+        </div>
+    </body>
